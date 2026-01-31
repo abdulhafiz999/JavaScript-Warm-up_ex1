@@ -1,0 +1,24 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Script Placement</title>
+  </head>
+  <body>
+    <h1>Welcome</h1>
+    <p id="message">
+      This is some initial text that will change when you click the button.
+    </p>
+    <button id="revealBtn">Reveal Secret</button>
+
+    <!-- 
+    Script placed at the end of body for optimal performance:
+    1. HTML content loads and renders first, preventing blank page
+    2. DOM elements are available when script runs (no need for DOMContentLoaded)
+    3. Non-blocking - doesn't delay page rendering
+    4. Best practice for scripts that manipulate DOM elements
+    -->
+    <script src="script1.js"></script>
+  </body>
+</html>
