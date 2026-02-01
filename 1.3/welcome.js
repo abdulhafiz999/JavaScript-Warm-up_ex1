@@ -9,10 +9,10 @@ function welcomeUser(name = "Guest", isMember) {
 // Function calls (all possible outputs)
 
 // 1. Member with a name
-welcomeUser("Hafiz", true);
+welcomeUser("Abdul Hafiz", true);
 
 // 2. Non-member with a name
-welcomeUser("Aisha", false);
+welcomeUser("Abdul Basit", false);
 
 // 3. Member with default name
 welcomeUser(undefined, true);
